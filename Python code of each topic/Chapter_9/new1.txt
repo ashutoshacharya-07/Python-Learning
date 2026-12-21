@@ -1,0 +1,5 @@
+Hello World
+This is a file program 
+In this we are going to 
+demonstrate the use of readline 
+and readlines .
